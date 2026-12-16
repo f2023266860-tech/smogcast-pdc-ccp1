@@ -1,0 +1,8 @@
+compiler: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+flags:    -O2 -std=c++17 -Wall -Iinclude
+date:     2026-12-15T23:43:15+05:00
+machine:  Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+cpu:      Intel(R) Core(TM) i5-5300U CPU @ 2.30GHz
+cores:    4
+git:      ffc8933
+header md5: 7956124fe5e342f194e940084d3869ef

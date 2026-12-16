@@ -1,0 +1,2 @@
+tier S (32 members): min 5.0592 s  median 5.1361 s  max 6.0077 s  (5 reps)
+tier M (4 members): min 31.9948 s  median 33.3229 s  max 39.4662 s  (5 reps)
