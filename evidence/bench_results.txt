@@ -1,0 +1,12 @@
+tier S n=120 members=32 reps=5 total: min=1.0062 median=1.0167
+tier S n=120 members=32 reps=5 stencil: min=0.7963 median=0.8101
+tier S n=120 members=32 reps=5 host: min=0.0551 median=0.0558
+tier S n=120 members=32 reps=5 stats_out: min=0.1496 median=0.1499
+tier M n=480 members=4 reps=5 total: min=12.4790 median=12.6690
+tier M n=480 members=4 reps=5 stencil: min=11.2743 median=11.4688
+tier M n=480 members=4 reps=5 host: min=0.8955 median=0.9098
+tier M n=480 members=4 reps=5 stats_out: min=0.2729 median=0.2795
+tier L n=1200 members=1 reps=3 total: min=60.4745 median=61.5630
+tier L n=1200 members=1 reps=3 stencil: min=54.9633 median=56.0105
+tier L n=1200 members=1 reps=3 host: min=5.0714 median=5.1140
+tier L n=1200 members=1 reps=3 stats_out: min=0.4339 median=0.4351

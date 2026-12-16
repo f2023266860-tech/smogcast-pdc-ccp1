@@ -1,0 +1,8 @@
+rows: reference 1536, yours 1536; rtol 1e-09
+worst relative error 9.95e-13 at member 19, hour 46, exposure: yours 100.4933887814, reference 100.4933887815
+prob_sum: yours 212270, reference 212270
+RESULT: PASS
+rows: reference 192, yours 192; rtol 1e-09
+worst relative error 9.94e-13 at member 2, hour 40, max[d6]: yours 100.5559838993, reference 100.5559838992
+prob_sum: yours 468429, reference 468429
+RESULT: PASS
