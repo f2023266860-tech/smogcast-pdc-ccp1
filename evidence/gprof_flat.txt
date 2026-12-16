@@ -1,0 +1,9 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  us/call  us/call  name    
+ 65.87      0.83     0.83    38400    21.61    21.61  step(double const*, double*, double const*, int, int, Co
+ 19.84      1.08     0.25                             main
+  8.73      1.19     0.11 67613783     0.00     0.00  write_stats(_IO_FILE*, int, int, Stats const*, int, doub
+  3.17      1.23     0.04                             _init

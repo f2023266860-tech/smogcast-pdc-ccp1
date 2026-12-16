@@ -1,0 +1,6 @@
+rows: reference 1536, yours 1536; rtol 1e-09
+worst relative error 2.65e+00 at member 19, hour 32, mean[d8]: yours 171.51534942, reference 47.00052150171
+FAIL: 29020 values outside the tolerance
+FAIL: 2861 exceedance counts differ; first: member 0, hour 1, C > 150: yours 46, reference 30 (borderline cells 0)
+FAIL: prob_sum: yours 212032, reference 212270 (allowed difference 0); check that the 48-hour peak is taken over the 48 end-of-hour fields
+RESULT: FAIL
