@@ -2,3 +2,4 @@ build/
 results/
 *.o
 gmon.out
+src/serial/smogcast_serial
